@@ -1,0 +1,7 @@
+streamlit
+groq
+pymupdf
+tavily-python
+python-dotenv
+requests
+python-docx
